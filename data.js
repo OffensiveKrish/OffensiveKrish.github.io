@@ -4,7 +4,7 @@ const PORTFOLIO_DATA = {
             name: "Gungun (গুনগুন) Music",
             category: "android",
             language: "Kotlin • Jetpack Compose • Media3",
-            status: "Active • v2026.11.2",
+            status: "Open Source • v2026.11.2",
             description: "Flagship open-source Android music streaming application featuring ad-free playback, offline downloads, synchronized & Romanized lyrics, Listen Together, Equalizer, and Pure AMOLED theming.",
             repoUrl: "https://github.com/OffensiveKrish/GUNGUN",
             liveUrl: "https://offensivekrish.github.io/GUNGUN/",
@@ -14,50 +14,10 @@ const PORTFOLIO_DATA = {
             name: "Portly",
             category: "android",
             language: "Kotlin • Material 3",
-            status: "Active",
+            status: "Open Source",
             description: "Enterprise-grade Android local server suite (FTPS, HTTPS, FTP, HTTP) and multi-protocol remote storage client supporting SFTP, FTPS, FTP, WebDAV, and SMB with live client monitoring.",
             repoUrl: "https://github.com/OffensiveKrish/Portly",
             liveUrl: "",
-            downloadUrl: ""
-        },
-        {
-            name: "Kapture",
-            category: "android",
-            language: "Android • Personal Finance",
-            status: "Independent Product",
-            description: "Personal finance & financial management Android application featuring Financial Account Management, Transaction Management & Detection, Bank/Credit Card Management, Financial Insights, Financial Vault, and Trusted Legacy Recovery.",
-            repoUrl: "",
-            liveUrl: "",
-            downloadUrl: ""
-        },
-        {
-            name: "Upgrdify Governance Suite",
-            category: "enterprise",
-            language: "Enterprise SaaS & On-Premises",
-            status: "Upgrdify Ecosystem",
-            description: "Enterprise governance and compliance platform covering Platform & Tenant Administration, Identity & Access Management (IAM), Governance Workflows, Security Policy Management, and Compliance/Audit Management.",
-            repoUrl: "",
-            liveUrl: "https://upgrdify.ai",
-            downloadUrl: ""
-        },
-        {
-            name: "Upgrdify Security Platform",
-            category: "security",
-            language: "Security Operations",
-            status: "Upgrdify Ecosystem",
-            description: "Centralized vulnerability scanning, security assessment, scanner adapter integration, vulnerability lifecycle management, security reporting, and security operations.",
-            repoUrl: "",
-            liveUrl: "https://docs.upgrdify.ai",
-            downloadUrl: ""
-        },
-        {
-            name: "UpgrdifyAI",
-            category: "enterprise",
-            language: "Voice & Conversational AI",
-            status: "Upgrdify Ecosystem",
-            description: "Voice AI and conversational autonomous AI agents platform featuring real-time monitoring, predictive analytics, fraud & anomaly detection, and enterprise integrations.",
-            repoUrl: "",
-            liveUrl: "https://studio.upgrdify.ai",
             downloadUrl: ""
         },
         {
