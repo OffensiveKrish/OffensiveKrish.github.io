@@ -313,9 +313,9 @@
                 </div>
 
                 <div style="margin-top: 32px;">
-                    <div class="eyebrow">Enterprise Engagements</div>
-                    <h3 style="margin-bottom: 14px;">Key Security Audits &amp; Client Assessments</h3>
-                    <div id="engagements-grid" class="grid-3"></div>
+                    <div class="eyebrow">Practice Areas</div>
+                    <h3 style="margin-bottom: 14px;">Security Domains &amp; Assessment Capabilities</h3>
+                    <div id="engagements-grid" class="grid-2"></div>
                 </div>
             </div>
         </section>
@@ -639,11 +639,11 @@
         }, { threshold: 0.06 });
         document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
 
-        // Populate Engagements, Tools, Recognition
-        document.getElementById("engagements-grid").innerHTML = PORTFOLIO_DATA.clientEngagements.map(e => `
+        // Populate Practice Domains, Tools, Recognition
+        document.getElementById("engagements-grid").innerHTML = PORTFOLIO_DATA.domainCapabilities.map(d => `
             <article class="card">
-                <h4 style="margin-bottom:6px;">${e.org}</h4>
-                <p style="color:var(--text-muted); font-size:0.88rem;">${e.scope}</p>
+                <h4 style="margin-bottom:6px;">${d.domain}</h4>
+                <p style="color:var(--text-muted); font-size:0.88rem;">${d.scope}</p>
             </article>
         `).join("");
 

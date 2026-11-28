@@ -71,21 +71,11 @@ const PORTFOLIO_DATA = {
             downloadUrl: ""
         }
     ],
-    clientEngagements: [
-        { org: "United Bank of India, Kolkata", scope: "Red Team, Source Code Analysis, Firewall/Router/Switch Audit, iOS & Android Audit, Internal/External Network & Web VAPT" },
-        { org: "Damodar Valley Corporation (DVC), Kolkata", scope: "Internal Network Pentesting, Internal Web App Pentesting, Red Team Exercise" },
-        { org: "ASA International India Microfinance", scope: "Firewall Audit, iOS & Android App Security Audit, Internal & External Network & Web VAPT" },
-        { org: "Bangiya Gramin Vikash Bank (BGVB)", scope: "Information System (IS) Audit" },
-        { org: "The Burdwan Central Co-operative Bank", scope: "Internal & External Network VAPT, Internal & External Web App VAPT" },
-        { org: "Capital Small Finance Bank", scope: "Internal & External Web Application VAPT, iOS & Android Mobile App Audit" },
-        { org: "North Eastern Development Finance Corp (NEDFi)", scope: "Internal & External Web Application VAPT" },
-        { org: "Haldia Petrochemicals", scope: "Internal & External Web Application Pentesting" },
-        { org: "Kotak General Insurance (Motor & Mcube)", scope: "Android Application Security Testing & Web Application Pentesting" },
-        { org: "Reliance General Insurance (VCC & TGG)", scope: "Web Application Penetration Testing" },
-        { org: "ISSAC (M-Passbook, WisePay, WiseBank)", scope: "Android Application Security Testing & Web Application Pentesting" },
-        { org: "KGI-TCG-MCube", scope: "Web Application & Mobile Application Penetration Testing" },
-        { org: "Globsyn & ORITSO", scope: "Internal Server VAPT" },
-        { org: "AirJaldi Networks", scope: "Internal Network VAPT" }
+    domainCapabilities: [
+        { domain: "Banking & Financial Services", scope: "Core banking & mobile app VAPT, payment system data audits, RBI Cyber Security Framework & ISMS compliance." },
+        { domain: "Enterprise & Industrial Infrastructure", scope: "Internal & external network VAPT, Red Team exercises, firewall/router/switch configuration audits, and source code reviews." },
+        { domain: "Insurance & FinTech Applications", scope: "Android & iOS mobile security assessments, API penetration testing, and web application vulnerability remediation." },
+        { domain: "Regulatory & Governance Audits", scope: "ISO/IEC 27001 ISMS auditing, UIDAI compliance assessments, risk evaluation, and KRI/KPI remediation tracking." }
     ],
     acknowledgedBy: [
         "NCIIPC (GOVT.IN) — Top 15 Security Researcher (July 2020 Newsletter)",
